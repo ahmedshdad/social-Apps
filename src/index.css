@@ -1,0 +1,19 @@
+ @import "tailwindcss";
+
+ @import "flowbite/src/themes/default";
+ @plugin "flowbite/plugin";
+@source "../node_modules/flowbite";
+
+
+ @utility container {
+    margin:auto;
+     @media (width >= 96rem  ) {
+        max-width: 80rem  ;
+    }
+ }
+
+ @layer components{
+   .btn{
+     @apply bg-blue-500 text-white py-2 px-3 cursor-pointer hover:bg-white hover:outline-2 hover:text-blue-500 transition-all duration-500 rounded-md
+   }
+ }
